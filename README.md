@@ -1,0 +1,1 @@
+ini adalah projek dari fzkunzz team Indonesia yang dibuat oleh direktur nya Fauzan zain yang mempermudah integration iPaymu cukup set session saja tanpa membuat webhook atau kode cURL api ke iPaymu,kamu cukup baca file panduan nya 
